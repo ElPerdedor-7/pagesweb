@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda de Accesorios y Reparaciones para Celulares - Smart Ventura Extendido</title>
+    <!-- Importar TailwindCSS para estilos responsivos y modernos -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Importar Boxicons para iconos únicos sin emojis -->
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <!-- Estilos adicionales personalizados -->
+    <style>
+        /* Animaciones sutiles para un toque único */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        .fade-in-up {
+            animation: fadeInUp 0.8s ease-out;
+        }
+        /* Efectos hover en botones */
+        .btn-hover {
+            transition: all 0.3s ease;
+        }
+        .btn-hover:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+        /* Cuadrícula responsiva para productos */
+        @media (max-width: 768px) {
+            .grid-products {
+                grid-template-columns: 1fr;
+            }
+        }
+        /* Fallback para imágenes */
+        .image-container {
+            position: relative;
+        }
+        .image-fallback {
+            display: none;
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-color: #f5f5f5;
+            justify-content: center;
+            align-items: center;
+            font-size: 14px;
+            color: #666;
+        }
+        /* Estilos para navegación */
+        nav {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-900 font-sans">
+    <!-- Barra de navegación -->
+    <nav class="bg-white shadow-md">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <h1 class="text-xl font-bold text-blue-600">Smart Ventura</h1>
+            <ul class="flex space-x-6">
+                <li><a href="#accesorios" class="hover:text-blue-600">Accesorios</a></li>
+                <li><a href="#servicios" class="hover:text-blue-600">Servicios</a></li>
+                <li><a href="#testimoniales" class="hover:text-blue-600">Testimonios</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Encabezado con título único -->
+    <header class="bg-gradient-to-r from-blue-600 to-purple-600 text-white py-12 shadow-lg">
+        <div class="container mx-auto px-4 text-center fade-in-up">
+            <h1 class="text-4xl md:text-5xl font-bold mb-4">Bienvenido a Smart Ventura</h1>
+            <p class="text-lg md:text-xl mb-6">Tu destino premium para accesorios, reparaciones y más. Todo lo que necesitas para tu celular en un solo lugar.</p>
+            <p class="text-md">Descubre una experiencia única con nuestro catálogo ampliado y servicios profesionales.</p>
+        </div>
+    </header>
+
+    <!-- Sección de Accesorios (Expandida) -->
+    <section id="accesorios" class="py-16 px-4 bg-white">
+        <div class="container mx-auto">
+            <h2 class="text-3xl md:text-4xl font-semibold text-center mb-12 fade-in-up">Nuestros Accesorios en Venta - Catálogo Ampliado</h2>
+            <p class="text-center mb-8">Explora una selección más amplia de productos de alta calidad para proteger y mejorar tu dispositivo.</p>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 grid-products">
+                <!-- Producto 1 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden fade-in-up transition duration-300 hover:shadow-xl">
+                    <div class="image-container">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/90aff2f3-da0f-42c0-89a5-72c6c5010926.png" alt="Funda protectora translúcida para iPhone con patrón geométrico en vidrio templado, disponible en colores negro y rosa, vista frontal sobre mesa blanca con iluminación natural" class="w-full h-48 object-cover" onerror="showFallback(this)" />
+                        <div class="image-fallback">Imagen no disponible</div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-xl font-bold mb-2">Funda Protectora Premium</h3>
+                        <p class="text-gray-600 mb-4">Protege tu dispositivo con estilo. Disponible en múltiples colores y diseños innovadores.</p>
+                        <p class="text-2xl font-bold text-blue-600">Bs 50</p>
+                        <button class="bg-blue-600 text-white px-4 py-2 rounded mt-4 btn-hover w-full" onclick="alert('Producto agregado al carrito (simulado)')">
+                            <i class="bx bx-cart-alt mr-2"></i>Agregar al Carrito
+                        </button>
+                    </div>
+                </div>
+                <!-- Producto 2 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden fade-in-up transition duration-300 hover:shadow-xl">
+                    <div class="image-container">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/2623dc29-cf99-4bd7-bf4b-eba57b294c43.png" alt="Cargador rápido USB-C blanco con indicador LED, cable enrollable negro, visto sobre fondo minimalista gris con elementos tecnológicos al lado" class="w-full h-48 object-cover" onerror="showFallback(this)" />
+                        <div class="image-fallback">Imagen no disponible</div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-xl font-bold mb-2">Cargador Rápido USB-C</h3>
+                        <p class="text-gray-600 mb-4">Carga tu celular en minutos. Compatible con todos los dispositivos modernos y de última generación.</p>
+                        <p class="text-2xl font-bold text-blue-600">Bs 150</p>
+                        <button class="bg-blue-600 text-white px-4 py-2 rounded mt-4 btn-hover w-full" onclick="alert('Producto agregado al carrito (simulado)')">
+                            <i class="bx bx-cart-alt mr-2"></i>Agregar al Carrito
+                        </button>
+                    </div>
+                </div>
+                <!-- Producto 3 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden fade-in-up transition duration-300 hover:shadow-xl">
+                    <div class="image-container">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/5f561ec9-64f4-4034-96e7-287274edd686.png" alt="Audífonos inalámbricos negros con estuche de carga ovalado, micrófono integrado, ilustración en 3D vista desde arriba sobre superficie lisa" class="w-full h-48 object-cover" onerror="showFallback(this)" />
+                        <div class="image-fallback">Imagen no disponible</div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-xl font-bold mb-2">Audífonos Inalámbricos</h3>
+                        <p class="text-gray-600 mb-4">Sonido de alta calidad con cancelación de ruido activa. Batería de larga duración para toda tu jornada.</p>
+                        <p class="text-2xl font-bold text-blue-600">Bs 550</p>
+                        <button class="bg-blue-600 text-white px-4 py-2 rounded mt-4 btn-hover w-full" onclick="alert('Producto agregado al carrito (simulado)')">
+                            <i class="bx bx-cart-alt mr-2"></i>Agregar al Carrito
+                        </button>
+                    </div>
+                </div>
+                <!-- Producto 4 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden fade-in-up transition duration-300 hover:shadow-xl">
+                    <div class="image-container">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/231ba494-8964-47ba-8bd3-130593a9b8f1.png" alt="Protector de pantalla vidrio templado transparente con adhesivo fácil de aplicar, para dispositivos iOS y Android, visto en ángulo sobre fondo neutro" class="w-full h-48 object-cover" onerror="showFallback(this)" />
+                        <div class="image-fallback">Imagen no disponible</div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-xl font-bold mb-2">Protector de Pantalla</h3>
+                        <p class="text-gray-600 mb-4">Vidrio templado de máxima dureza para proteger tu pantalla de rayones y caídas.</p>
+                        <p class="text-2xl font-bold text-blue-600">Bs 20</p>
+                        <button class="bg-blue-600 text-white px-4 py-2 rounded mt-4 btn-hover w-full" onclick="alert('Producto agregado al carrito (simulado)')">
+                            <i class="bx bx-cart-alt mr-2"></i>Agregar al Carrito
+                        </button>
+                    </div>
+                </div>
+                <!-- Producto 5 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden fade-in-up transition duration-300 hover:shadow-xl">
+                    <div class="image-container">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/16bee707-88a2-41a8-b42c-9b70b6ca280a.png" alt="Batería externa compacta plateada con puerto USB triple, capacidad de 10000mAh, indicadores LED, vista lateral contra fondo blanco limpio" class="w-full h-48 object-cover" onerror="showFallback(this)" />
+                        <div class="image-fallback">Imagen no disponible</div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-xl font-bold mb-2">Batería Externa</h3>
+                        <p class="text-gray-600 mb-4">Potente batería portátil para mantener tu dispositivo cargado todo el día. Ideal para viajes largos.</p>
+                        <p class="text-2xl font-bold text-blue-600">Bs 140</p>
+                        <button class="bg-blue-600 text-white px-4 py-2 rounded mt-4 btn-hover w-full" onclick="alert('Producto agregado al carrito (simulado)')">
+                            <i class="bx bx-cart-alt mr-2"></i>Agregar al Carrito
+                        </button>
+                    </div>
+                </div>
+                <!-- Producto 6 -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden fade-in-up transition duration-300 hover:shadow-xl">
+                    <div class="image-container">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/079d5c8f-aff9-4c2f-b5bd-f748510b6ceb.png" alt="Soporte para auto magnetico negro ajustable, compatible con navegadores y cargadores inalámbricos, montado en tablero de auto con iluminación natural" class="w-full h-48 object-cover" onerror="showFallback(this)" />
+                        <div class="image-fallback">Imagen no disponible</div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="text-xl font-bold mb-2">Soporte para Auto</h3>
+                        <p class="text-gray-600 mb-4">Montaje seguro y magnético para usar tu celular en el auto sin distracciones. Soporta navegación y carga inalámbrica.</p>
+                        <p class="text-2xl font-bold text-blue-600">Bs 210</p>
+                        <button class="bg-blue-600 text-white px-4 py-2 rounded mt-4 btn-hover w-full" onclick="alert('Producto agregado al carrito (simulado)')">
+                            <i class="bx bx-cart-alt mr-2"></i>Agregar al Carrito
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Servicios (Expandida) -->
+    <section id="servicios" class="py-16 px-4 bg-gray-50">
+        <div class="container mx-auto">
+            <h2 class="text-3xl md:text-4xl font-semibold text-center mb-12 fade-in-up">Nuestros Servicios de Calidad</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Servicio 1: Reparaciones -->
+                <div class="bg-white rounded-lg shadow-md p-6 text-center fade-in-up">
+                    <i class="bx bx-wrench text-4xl text-blue-600 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-4">Reparaciones Expertas</h3>
+                    <p class="text-gray-600 mb-4">Reparamos pantallas rotas, baterías defectuosas, software corrupto y más. Servicio rápido y garantizado.</p>
+                    <a id="whatsapp-btn-repair" href="#" class="bg-green-500 text-white px-4 py-2 rounded btn-hover">
+                        <i class="bx bx-message-detail mr-2"></i>Contactar
+                    </a>
+                </div>
+                <!-- Servicio 2: Diagnóstico Gratuito -->
+                <div class="bg-white rounded-lg shadow-md p-6 text-center fade-in-up">
+                    <i class="bx bx-search-alt text-4xl text-blue-600 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-4">Diagnóstico Gratuito</h3>
+                    <p class="text-gray-600 mb-4">Evalúa gratis el estado de tu celular. Recibe un informe detallado y presupuesto sin compromiso.</p>
+                    <button class="bg-blue-600 text-white px-4 py-2 rounded btn-hover" onclick="alert('Servicio solicitado (simulado)')">
+                        <i class="bx bx-check-circle mr-2"></i>Solicitar
+                    </button>
+                </div>
+                <!-- Servicio 3: Asistencia Técnica -->
+                <div class="bg-white rounded-lg shadow-md p-6 text-center fade-in-up">
+                    <i class="bx bx-support text-4xl text-blue-600 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-4">Asistencia Técnica 24/7</h3>
+                    <p class="text-gray-600 mb-4">Soporte técnico las 24 horas del día. Resolvemos tus consultas sobre cualquier tema relacionado con celulares.</p>
+                    <a href="mailto:soporte@celhub.com" class="bg-purple-500 text-white px-4 py-2 rounded btn-hover">
+                        <i class="bx bx-envelope mr-2"></i>Contactar
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Testimonios -->
+    <section id="testimoniales" class="py-16 px-4 bg-white">
+        <div class="container mx-auto text-center">
+            <h2 class="text-3xl md:text-4xl font-semibold mb-12 fade-in-up">Opiniones de Nuestros Clientes</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-gray-50 p-6 rounded-lg shadow-md fade-in-up">
+                    <p class="text-gray-600 mb-4">"Excelente servicio de reparación. Arreglaron mi pantalla en un día y a un precio justo. Muy recomendables."</p>
+                    <p class="font-bold">- María García</p>
+                    <div class="flex justify-center mt-2">
+                        <i class="bx bxs-star text-yellow-500"></i>
+                        <i class="bx bxs-star text-yellow-500"></i>
+                        <i class="bx bxs-star text-yellow-500"></i>
+                        <i class="bx bxs-star text-yellow-500"></i>
+                        <i class="bx bxs-star text-yellow-500"></i>
+                    </div>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-lg shadow-md fade-in-up">
+                    <p class="text-gray-600 mb-4">"Compré accesorios aquí y la calidad es increíble. Los audífonos suenan mejor que los originales."</p>
+                    <p class="font-bold">- Juan Pérez</p>
+                    <div class="flex justify-center mt-2">
+                        <i class="bx bxs-star text-yellow-500"></i>
+                        <i class="bx bxs-star text-yellow-500"></i>
+                        <i class="bx bxs-star text-yellow-500"></i>
+                        <i class="bx bxs-star text-yellow-500"></i>
+                        <i class="bx bx-star text-gray-300"></i>
+                    </div>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-lg shadow-md fade-in-up">
+                    <p class="text-gray-600 mb-4">"El diagnóstico gratuito me ayudó a entender qué necesitaba mi teléfono. Servicio profesional al 100%."</p>
+                    <p class="font-bold">- Ana López</p>
+                    <div class="flex justify-center mt-2">
+                        <i class="bx bxs-star text-yellow-500"></i>
+                        <i class="bx bxs-star text-yellow-500"></i>
+                        <i class="bx bxs-star text-yellow-500"></i>
+                        <i class="bx bxs-star text-yellow-500"></i>
+                        <i class="bx bxs-star text-yellow-500"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Pie de página -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-4 text-center">
+            <p>© 2025 Smart Ventura. Todos los derechos reservados.</p>
+            <p class="mt-2">Síguenos en redes sociales para más ofertas exclusivas.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript para funcionalidades -->
+    <script>
+        function showFallback(img) {
+            const container = img.parentNode;
+            const fallback = container.querySelector('.image-fallback');
+            if (fallback) {
+                fallback.style.display = 'flex';
+            }
+            img.style.display = 'none';
+        }
+
+        document.getElementById('whatsapp-btn-repair').addEventListener('click', function(e) {
+            e.preventDefault();
+            // Configuración para WhatsApp Business: Número de teléfono ficticio (reemplaza con uno real)
+            const phone = '59174610208'; // Reemplaza con tu número de WhatsApp Business
+            // Mensaje preimplementado en español
+            const message = 'Hola, me gustaría solicitar una reparación para mi celular. ¿Puedes ayudarme?';
+            // URL para WhatsApp con mensaje codificado
+            const url = `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
+            // Abrir en nueva pestaña para mejor experiencia de usuario
+            window.open(url, '_blank');
+        });
+
+        // Scroll suave para navegación
+        function smoothScrollTo(elementId) {
+            const element = document.getElementById(elementId);
+            if (element) {
+                element.scrollIntoView({ behavior: 'smooth' });
+            }
+        }
+
+        // Agregar eventos de clic a los enlaces de navegación
+        document.querySelectorAll('nav a').forEach(link => {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href').substring(1);
+                smoothScrollTo(targetId);
+            });
+        });
+
+        // Desvanecer entrada en elementos al cargar la página
+        window.addEventListener('load', function() {
+            const elements = document.querySelectorAll('.fade-in-up');
+            elements.forEach(el => el.classList.add('fade-in-up'));
+        });
+    </script>
+</body>
+</html>
+</content>
+</create_file>
